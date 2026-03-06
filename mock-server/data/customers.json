@@ -1,0 +1,233 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "first_name": "James",
+    "last_name": "Smith",
+    "email": "james.smith@example.com",
+    "phone": "555-0101",
+    "address": "123 Main St, Springfield",
+    "date_of_birth": "1980-05-15",
+    "account_balance": 1500.50,
+    "created_at": "2023-01-10T08:30:00Z"
+  },
+  {
+    "customer_id": "CUST-002",
+    "first_name": "Maria",
+    "last_name": "Garcia",
+    "email": "maria.g@example.com",
+    "phone": "555-0102",
+    "address": "456 Oak Ave, Riverside",
+    "date_of_birth": "1992-11-20",
+    "account_balance": 3200.75,
+    "created_at": "2023-02-15T14:45:00Z"
+  },
+  {
+    "customer_id": "CUST-003",
+    "first_name": "David",
+    "last_name": "Chen",
+    "email": "d.chen@example.com",
+    "phone": "555-0103",
+    "address": "789 Pine Rd, Lakeshore",
+    "date_of_birth": "1985-08-05",
+    "account_balance": 850.20,
+    "created_at": "2023-03-22T09:15:00Z"
+  },
+  {
+    "customer_id": "CUST-004",
+    "first_name": "Sarah",
+    "last_name": "Williams",
+    "email": "sarah.w@example.com",
+    "phone": "555-0104",
+    "address": "321 Elm St, Hill Valley",
+    "date_of_birth": "1978-04-12",
+    "account_balance": 4500.00,
+    "created_at": "2023-04-05T11:20:00Z"
+  },
+  {
+    "customer_id": "CUST-005",
+    "first_name": "Michael",
+    "last_name": "Brown",
+    "email": "mbrown@example.com",
+    "phone": "555-0105",
+    "address": "654 Birch Ln, Fairview",
+    "date_of_birth": "1995-12-30",
+    "account_balance": 120.50,
+    "created_at": "2023-05-18T16:00:00Z"
+  },
+  {
+    "customer_id": "CUST-006",
+    "first_name": "Emma",
+    "last_name": "Jones",
+    "email": "emma.j@example.com",
+    "phone": "555-0106",
+    "address": "987 Cedar Dr, Brookside",
+    "date_of_birth": "1988-07-25",
+    "account_balance": 6700.80,
+    "created_at": "2023-06-12T10:45:00Z"
+  },
+  {
+    "customer_id": "CUST-007",
+    "first_name": "William",
+    "last_name": "Davis",
+    "email": "wdavis@example.com",
+    "phone": "555-0107",
+    "address": "147 Maple Ct, Westwood",
+    "date_of_birth": "1975-02-18",
+    "account_balance": 2100.25,
+    "created_at": "2023-07-30T13:30:00Z"
+  },
+  {
+    "customer_id": "CUST-008",
+    "first_name": "Olivia",
+    "last_name": "Miller",
+    "email": "olivia.m@example.com",
+    "phone": "555-0108",
+    "address": "258 Ash Way, Eastland",
+    "date_of_birth": "1990-09-08",
+    "account_balance": 5300.90,
+    "created_at": "2023-08-14T09:00:00Z"
+  },
+  {
+    "customer_id": "CUST-009",
+    "first_name": "Daniel",
+    "last_name": "Wilson",
+    "email": "dwilson@example.com",
+    "phone": "555-0109",
+    "address": "369 Spruce Blvd, Northfield",
+    "date_of_birth": "1983-11-14",
+    "account_balance": 890.40,
+    "created_at": "2023-09-02T15:20:00Z"
+  },
+  {
+    "customer_id": "CUST-010",
+    "first_name": "Sophia",
+    "last_name": "Taylor",
+    "email": "sophia.t@example.com",
+    "phone": "555-0110",
+    "address": "741 Willow Pkwy, Southgate",
+    "date_of_birth": "1998-03-27",
+    "account_balance": 410.15,
+    "created_at": "2023-10-21T11:10:00Z"
+  },
+  {
+    "customer_id": "CUST-011",
+    "first_name": "Matthew",
+    "last_name": "Anderson",
+    "email": "manderson@example.com",
+    "phone": "555-0111",
+    "address": "852 Poplar St, Westpointe",
+    "date_of_birth": "1972-06-03",
+    "account_balance": 9200.00,
+    "created_at": "2023-11-05T08:50:00Z"
+  },
+  {
+    "customer_id": "CUST-012",
+    "first_name": "Isabella",
+    "last_name": "Thomas",
+    "email": "isabella.t@example.com",
+    "phone": "555-0112",
+    "address": "963 Cherry Ln, Riverton",
+    "date_of_birth": "1987-10-19",
+    "account_balance": 1850.60,
+    "created_at": "2023-12-18T14:25:00Z"
+  },
+  {
+    "customer_id": "CUST-013",
+    "first_name": "Joseph",
+    "last_name": "Jackson",
+    "email": "jjackson@example.com",
+    "phone": "555-0113",
+    "address": "159 Cypress Dr, Bayside",
+    "date_of_birth": "1993-01-22",
+    "account_balance": 3400.30,
+    "created_at": "2024-01-08T10:15:00Z"
+  },
+  {
+    "customer_id": "CUST-014",
+    "first_name": "Mia",
+    "last_name": "White",
+    "email": "mia.w@example.com",
+    "phone": "555-0114",
+    "address": "753 Redwood Ave, Cliffside",
+    "date_of_birth": "1981-05-09",
+    "account_balance": 7100.45,
+    "created_at": "2024-02-14T16:40:00Z"
+  },
+  {
+    "customer_id": "CUST-015",
+    "first_name": "Anthony",
+    "last_name": "Harris",
+    "email": "aharris@example.com",
+    "phone": "555-0115",
+    "address": "951 Walnut Cir, Parkview",
+    "date_of_birth": "1979-08-31",
+    "account_balance": 2600.80,
+    "created_at": "2024-03-22T09:30:00Z"
+  },
+  {
+    "customer_id": "CUST-016",
+    "first_name": "Charlotte",
+    "last_name": "Martin",
+    "email": "charlotte.m@example.com",
+    "phone": "555-0116",
+    "address": "357 Sycamore Pl, Highland",
+    "date_of_birth": "1994-12-05",
+    "account_balance": 590.20,
+    "created_at": "2024-04-10T11:55:00Z"
+  },
+  {
+    "customer_id": "CUST-017",
+    "first_name": "Andrew",
+    "last_name": "Thompson",
+    "email": "athompson@example.com",
+    "phone": "555-0117",
+    "address": "246 Hickory Ter, Valley Forge",
+    "date_of_birth": "1986-04-28",
+    "account_balance": 4800.10,
+    "created_at": "2024-05-15T13:20:00Z"
+  },
+  {
+    "customer_id": "CUST-018",
+    "first_name": "Amelia",
+    "last_name": "Garcia",
+    "email": "amelia.g@example.com",
+    "phone": "555-0118",
+    "address": "135 Magnolia Blvd, Rosemont",
+    "date_of_birth": "1991-07-16",
+    "account_balance": 150.75,
+    "created_at": "2024-06-03T15:10:00Z"
+  },
+  {
+    "customer_id": "CUST-019",
+    "first_name": "Joshua",
+    "last_name": "Martinez",
+    "email": "jmartinez@example.com",
+    "phone": "555-0119",
+    "address": "864 Larch Ct, Woodside",
+    "date_of_birth": "1977-11-23",
+    "account_balance": 8300.50,
+    "created_at": "2024-07-19T08:45:00Z"
+  },
+  {
+    "customer_id": "CUST-020",
+    "first_name": "Harper",
+    "last_name": "Robinson",
+    "email": "harper.r@example.com",
+    "phone": "555-0120",
+    "address": "975 Beech St, Clearview",
+    "date_of_birth": "1989-02-11",
+    "account_balance": 2900.95,
+    "created_at": "2024-08-25T14:30:00Z"
+  },
+  {
+    "customer_id": "CUST-021",
+    "first_name": "Christopher",
+    "last_name": "Clark",
+    "email": "cclark@example.com",
+    "phone": "555-0121",
+    "address": "319 Fir Ave, Sunnyside",
+    "date_of_birth": "1984-06-07",
+    "account_balance": 6100.25,
+    "created_at": "2024-09-12T10:00:00Z"
+  }
+]
